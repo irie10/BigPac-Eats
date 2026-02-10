@@ -1,0 +1,12 @@
+{
+  "name": "BigPac Eats",
+  "description": "Your go-to spot for delicious street food and drinks from various trucks and kiosks. Order with ease and get recommendations from our friendly AI attendant!",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ],
+  "countries": [
+    "*"
+  ]
+}
